@@ -34,7 +34,6 @@
     merkle-root: (buff 32)
   }
 )
-
 ;; Track individual payment status within batches
 (define-map payment-status
   { batch-id: uint, recipient: principal }
