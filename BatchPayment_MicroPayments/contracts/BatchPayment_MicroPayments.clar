@@ -193,7 +193,6 @@
     true
   )
 )
-
 ;; Withdraw accumulated micropayments (pull pattern)
 (define-public (withdraw-balance)
   (let
