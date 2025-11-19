@@ -210,7 +210,6 @@
     (ok balance)
   )
 )
-
 ;; Mark batch as processed
 (define-public (finalize-batch (batch-id uint))
   (let
