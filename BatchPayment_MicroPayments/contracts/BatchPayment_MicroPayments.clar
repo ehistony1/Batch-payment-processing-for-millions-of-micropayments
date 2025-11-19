@@ -108,7 +108,6 @@
 )
 
 ;; Public Functions - Batch Creation
-
 (define-public (create-batch (total-amount uint) (recipient-count uint) (merkle-root (buff 32)))
   (let
     (
