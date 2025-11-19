@@ -170,7 +170,6 @@
     (ok true)
   )
 )
-
 ;; Batch register recipients (gas-efficient approach)
 (define-public (register-recipients-batch (batch-id uint) (recipients (list 100 { recipient: principal, amount: uint })))
   (let
