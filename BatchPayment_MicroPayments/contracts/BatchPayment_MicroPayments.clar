@@ -142,7 +142,6 @@
 )
 
 ;; Public Functions - Payment Processing (Individual Claims)
-
 (define-public (claim-payment (batch-id uint) (amount uint))
   (let
     (
